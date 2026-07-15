@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mi Primera Web</title>
+    <style>
+        table, th, td {
+            border: 1px solid black
+        }
+
+
+
+    </style>
+</head>
+<body>  
+    <table style="width: 400px;" >
+        <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Precio</th>
+
+            </tr>
+        <tbody>
+            <tr>
+                <td>Leche</td>
+                <td>500$</td>
+            </tr>
+            <tr>
+                <td>Harina</td>
+                <td>1000$</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <td></td>
+            <td>Total: 1500$</td>
+
+        </tfoot>
+
+
+
+    </table>
+
+
+
+
+
+
+
+
+
+
+
+    <!--Ul es lista no ordenada-->
+    <ul>
+        <li >Elemento 1</li>
+        <li>Elemento 2</li>
+    </ul>
+
+    <!--ol es lista ordenada-->
+    <ol>
+        <li value="10">Elemento 1</li>
+        <li>
+            <ol>
+                <li style="list-style-type: lower-alpha;" >Sub elemento 1</li>
+                <li style="list-style-type: lower-alpha;" >Sub elemento 2</li>
+            </ol>
+        </li>
+        <li>Elemento 2</li>
+        <li>Elemento 3</li>
+        <li>Elemento 4</li>
+
+    </ol>
+
+
+
+
+
+
+
+
+
+
+
+    <form action="/formulario" method="POST">
+        <label for="nombre">Inserte el Nombre</label>
+        <input type="text"  id="nombre" name="nombre" placeholder="Ej: Hernan"/>
+        <br>
+        <label for="apellido">Inserte el Apellido</label>
+        <input type="text"  id="apellido" name="apellido" placeholder="Ej: Korneberger"/>
+        <br>
+        <textarea cols="50"   rows="10"  id="comentario" placeholder="Ingrese un comentario" name="comentario"></textarea>
+        <br>
+        <button type="reset" >Enviar</button>
+
+
+     </form>
+    <h1>Mi primer Heading</h1>
+    <h2>Mi Segundo Heading</h2>
+    <h3>Mi Tercer Heading</h3>
+    <h4>Mi Cuarto Heading</h4>
+    <p>Recordar que los Heading son solo para titulos y subtitulos</p>
+    <hr>Alumno:</hr>
+    <p>El nombre del alumno es Hernan Kroneberger</p>
+    <hr></hr>
+    <!--Este texto es un comnetario. No aprecera en la Pagina Web-->
+    <p>Este texto es <span style="color: blue;"> mucho mas largo</span> de lo que en realidad se muestra aqui.
+        <br> Estamos usando span y style=color. 
+        <br> Aca tambien estamos usando br, para poder bajar de linea en el mismo parrafo,
+         sin tener q volver a abrir p<br><br>
+        Tambien se puede hacer multiples saltos de pagina, con multiples br</p>
+    <a target="_blank" href="https://www.google.com">Ir a Google </a>
+    <a target="_blank" href="https://www.youtube.com">Ir a Youtube </a>
+    <img src="img/Frente-01-HD_001.png" width="300" 
+     />
+     
+
+
+        </html>
